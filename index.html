@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charleston Cocktail Week</title>
+  <meta name="description" content="Charleston Cocktail Week — a celebration of craft cocktails, local spirits, and the Holy City's best bars and bartenders.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Georgia', serif; background-color: #fdfaf5; color: #2b2320; }
+    .navbar-brand { font-weight: bold; letter-spacing: 1px; }
+    .hero {
+      background: linear-gradient(rgba(30, 20, 15, 0.55), rgba(30, 20, 15, 0.55)),
+                  url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #fff;
+      padding: 7rem 1rem;
+    }
+    .hero h1 { font-size: 3rem; font-weight: 700; }
+    .hero-photo-slot {
+      width: 220px;
+      height: 220px;
+      border: 3px dashed rgba(255,255,255,0.7);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: rgba(255,255,255,0.85);
+      font-size: 0.95rem;
+      padding: 1rem;
+      background-color: rgba(255,255,255,0.08);
+    }
+    .section-title {
+      font-weight: 700;
+      border-bottom: 3px solid #b8860b;
+      display: inline-block;
+      padding-bottom: 0.4rem;
+      margin-bottom: 2rem;
+    }
+    .card-place {
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      height: 100%;
+    }
+    .card-place .card-title { font-weight: 700; color: #7a4b13; }
+    footer { background-color: #2b2320; color: #f1e9dd; }
+    footer a { color: #d8b26a; }
+    .badge-gold { background-color: #b8860b; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#2b2320;">
+    <div class="container">
+      <a class="navbar-brand" href="#">Charleston Cocktail Week</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cocktail-bars">Cocktail Bars</a></li>
+          <li class="nav-item"><a class="nav-link" href="#food">Food</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero text-center">
+    <div class="container">
+      <h1>Charleston Cocktail Week</h1>
+      <p class="lead">A week-long celebration of craft cocktails, Lowcountry spirits, and the bartenders who make the Holy City shake, stir, and pour.</p>
+      <a href="#about" class="btn btn-lg mt-3" style="background-color:#b8860b; color:#fff;">Discover More</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="container py-5">
+    <h2 class="section-title">About Charleston Cocktail Week</h2>
+    <p class="fs-5">
+      Charleston Cocktail Week brings together the city's finest bars, distillers, and mixologists for a week
+      of tastings, classes, and celebrations of the craft cocktail. From historic speakeasies tucked behind
+      unmarked doors to rooftop lounges overlooking the harbor, Charleston's drinking culture reflects the
+      city's deep culinary roots and its love of hospitality. Whether you're a seasoned cocktail enthusiast or
+      just looking for a great night out, Cocktail Week is your guide to sipping your way through the Holy City.
+    </p>
+  </section>
+
+  <!-- Events -->
+  <section id="events" class="py-5" style="background-color:#f3ead9;">
+    <div class="container">
+      <h2 class="section-title">What to Expect</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card card-place p-3">
+            <div class="card-body">
+              <h5 class="card-title">Tasting Events</h5>
+              <p class="card-text">Sample seasonal cocktails and small-batch spirits from local distillers and visiting guest bartenders at pop-up tasting rooms around downtown.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-place p-3">
+            <div class="card-body">
+              <h5 class="card-title">Mixology Classes</h5>
+              <p class="card-text">Learn techniques from Charleston's top bartenders, covering everything from classic stirred drinks to modern molecular garnishes.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-place p-3">
+            <div class="card-body">
+              <h5 class="card-title">Bar Crawls</h5>
+              <p class="card-text">Guided evening crawls through King Street and the French Quarter showcase the city's best-loved cocktail destinations in one night.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Favorite Cocktail Places -->
+  <section id="cocktail-bars" class="container py-5">
+    <h2 class="section-title">Our Favorite Cocktail Places in Charleston</h2>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-place p-3">
+          <div class="card-body">
+            <span class="badge badge-gold mb-2">Cocktail Bar</span>
+            <h5 class="card-title">The Gin Joint</h5>
+            <p class="card-text">Tucked away on East Bay Street, The Gin Joint feels like stepping into a moody, old-world speakeasy. Try the Bartender's Choice, where you offer two descriptive words and the bartender crafts a surprise cocktail built around your taste.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-place p-3">
+          <div class="card-body">
+            <span class="badge badge-gold mb-2">Cocktail Bar</span>
+            <h5 class="card-title">Last Saint</h5>
+            <p class="card-text">A sleek, stylish spot on Meeting Street known for well-balanced cocktails and a moody, laid-back atmosphere. Ask about The Annex, its hidden speakeasy where bartenders design a one-of-a-kind drink based on your flavor preferences.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-place p-3">
+          <div class="card-body">
+            <span class="badge badge-gold mb-2">Cocktail Bar</span>
+            <h5 class="card-title">Prohibition</h5>
+            <p class="card-text">An Upper King Street favorite with plenty of energy, especially on live jazz nights. Its casual dining room, bright bar, and spacious patio each have their own vibe, making it easy to spend an entire evening here.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-place p-3">
+          <div class="card-body">
+            <span class="badge badge-gold mb-2">Cocktail Bar</span>
+            <h5 class="card-title">The Ordinary</h5>
+            <p class="card-text">Housed in a historic converted bank building, this seafood and oyster hall doubles as a serious rum and spirits destination. Order a daiquiri or one of its creative rum-forward house cocktails alongside fresh crudo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-place p-3">
+          <div class="card-body">
+            <span class="badge badge-gold mb-2">Cocktail Bar</span>
+            <h5 class="card-title">Little Palm</h5>
+            <p class="card-text">The poolside bar at The Ryder Hotel is as photogenic as it is delicious, with hotel- and surf-inspired cocktails perfect for a sunny afternoon or an easygoing evening out.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-place p-3">
+          <div class="card-body">
+            <span class="badge badge-gold mb-2">Cocktail Bar</span>
+            <h5 class="card-title">Citrus Club at The Dewberry</h5>
+            <p class="card-text">Perched on the 8th floor of The Dewberry hotel, this rooftop bar offers sweeping views of the Holy City alongside crushable, crowd-pleasing cocktails — a great spot to catch the sunset.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Favorite Food Places -->
+  <section id="food" class="py-5" style="background-color:#f3ead9;">
+    <div class="container">
+      <h2 class="section-title">Our Favorite Food Places in Charleston</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-place p-3">
+            <div class="card-body">
+              <span class="badge bg-secondary mb-2">Food</span>
+              <h5 class="card-title">Sweet Palm Coffee & Food</h5>
+              <p class="card-text">A cozy King Street café serving brefast, brunch, and grab-and-go favorites — the perfect place to fuel up before an evening of exploring Charleston's cocktail scene. The most popular dish is the Sweet Palm is the chicken caesar wrap and boca chicken wrap.</p>
+              <a href="https://sweetpalmcoffee.com" target="_blank" rel="noopener" class="btn btn-sm mt-2" style="background-color:#7a4b13; color:#fff;">Visit sweetpalmcoffee.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-place p-3">
+            <div class="card-body">
+              <span class="badge bg-secondary mb-2">Food</span>
+              <h5 class="card-title">Husk</h5>
+              <p class="card-text">Set in a restored Victorian house on Queen Street, Husk champions Southern ingredients grown and raised close to home. The ever-changing menu makes it a Charleston culinary landmark worth returning to again and again.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-place p-3">
+            <div class="card-body">
+              <span class="badge bg-secondary mb-2">Food</span>
+              <h5 class="card-title">Xiao Bao Biscuit</h5>
+              <p class="card-text">Housed in a former gas station on Rutledge Avenue, this lively spot serves bold, Asian-inspired dishes with a distinctly Lowcountry twist, and remains one of the city's favorite casual dinner destinations.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-place p-3">
+            <div class="card-body">
+              <span class="badge bg-secondary mb-2">Food</span>
+              <h5 class="card-title">Leon's Oyster Shop</h5>
+              <p class="card-text">Part oyster bar, part fried chicken joint, Leon's turns a converted auto body garage into one of Charleston's most beloved spots for fresh seafood, cold beer, and a lively patio atmosphere.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Charleston Cocktail Week. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
